@@ -10,7 +10,7 @@ Add your local and remote services, start the tunnel, and your traffic flows sea
 ## Architecture
 
 <p align="center">
-  <img src="images/Architecture.svg" alt="architecture" width="600">
+  <img src="images/Architecture.svg" width="600">
 </p>
 
 ## Screenshots
